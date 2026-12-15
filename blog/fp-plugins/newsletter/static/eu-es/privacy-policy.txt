@@ -1,3 +1,0 @@
-SUBJECT|Pribatutasun-politika|CONTENT|
-([url=admin.php?p=static&action=write&page=privacy-policy]Editatu nazazu![/url])
-|DATE|1321009871|VERSION|fp-1.4|AUTHOR|FlatPress|
